@@ -1,5 +1,9 @@
 > Imported copy of [google-antigravity/antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) by google-antigravity, kept for reference.
 
+> Fork maintained by Conor Gomes / 208 Fence and Gate LLC.
+
+License: Apache-2.0, see LICENSE.
+
 # Google Antigravity SDK
 
 The Google Antigravity SDK is a Python SDK for building AI agents powered by
